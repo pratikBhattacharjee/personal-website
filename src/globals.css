@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-gray-900 antialiased bg-white;
+  }
+}
+
+@layer utilities {
+  .prose {
+    @apply text-gray-700 leading-relaxed;
+  }
+
+  .prose h1 {
+    @apply text-4xl font-bold mt-12 mb-6 text-gray-900 leading-tight;
+  }
+
+  .prose h2 {
+    @apply text-3xl font-semibold mt-10 mb-4 text-gray-900 leading-tight;
+  }
+
+  .prose h3 {
+    @apply text-2xl font-semibold mt-8 mb-3 text-gray-900 leading-tight;
+  }
+
+  .prose p {
+    @apply mb-6 leading-8 text-lg;
+  }
+
+  .prose ul,
+  .prose ol {
+    @apply mb-6 pl-6 space-y-2;
+  }
+
+  .prose ul {
+    @apply list-disc;
+  }
+
+  .prose ol {
+    @apply list-decimal;
+  }
+
+  .prose li {
+    @apply mb-2 leading-7;
+  }
+
+  .prose li p {
+    @apply mb-2;
+  }
+
+  .prose a {
+    @apply text-blue-600 hover:text-blue-800 underline decoration-2 underline-offset-2 transition-colors;
+  }
+
+  .prose code {
+    @apply bg-gray-100 px-2 py-1 rounded text-sm font-mono text-gray-800;
+  }
+
+  .prose pre {
+    @apply bg-gray-900 text-gray-100 p-6 rounded-xl overflow-x-auto mb-8 border border-gray-800;
+  }
+
+  .prose pre code {
+    @apply bg-transparent p-0 text-gray-100 text-sm;
+  }
+
+  .prose blockquote {
+    @apply border-l-4 border-gray-300 pl-6 italic my-8 text-gray-700 text-lg leading-8;
+    @apply bg-gray-50 py-4 rounded-r-lg;
+  }
+
+  .prose blockquote p {
+    @apply mb-0;
+  }
+
+  .prose hr {
+    @apply my-12 border-gray-200;
+  }
+
+  .prose img {
+    @apply rounded-xl my-8 shadow-sm;
+  }
+
+  .prose strong {
+    @apply font-semibold text-gray-900;
+  }
+
+  .prose em {
+    @apply italic;
+  }
+
+  .prose table {
+    @apply w-full my-8 border-collapse;
+  }
+
+  .prose th {
+    @apply border border-gray-300 px-4 py-2 bg-gray-50 font-semibold text-left;
+  }
+
+  .prose td {
+    @apply border border-gray-300 px-4 py-2;
+  }
+}
+
