@@ -4,7 +4,13 @@
 
 @layer base {
   body {
-    @apply text-gray-900 antialiased bg-white;
+    @apply text-gray-800 antialiased;
+    background: #ffffff;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+  
+  ::selection {
+    @apply bg-gray-200 text-gray-900;
   }
 }
 
@@ -26,7 +32,7 @@
   }
 
   .prose p {
-    @apply mb-6 leading-8 text-lg;
+    @apply mb-6 leading-8 text-lg text-gray-700;
   }
 
   .prose ul,
@@ -43,7 +49,7 @@
   }
 
   .prose li {
-    @apply mb-2 leading-7;
+    @apply mb-2 leading-7 text-gray-700;
   }
 
   .prose li p {
@@ -51,24 +57,24 @@
   }
 
   .prose a {
-    @apply text-blue-600 hover:text-blue-800 underline decoration-2 underline-offset-2 transition-colors;
+    @apply text-gray-900 hover:text-gray-600 underline decoration-gray-400 decoration-2 underline-offset-2 transition-all;
   }
 
   .prose code {
-    @apply bg-gray-100 px-2 py-1 rounded text-sm font-mono text-gray-800;
+    @apply bg-gray-100 px-2 py-0.5 rounded text-sm font-mono text-gray-800 border border-gray-200;
   }
 
   .prose pre {
-    @apply bg-gray-900 text-gray-100 p-6 rounded-xl overflow-x-auto mb-8 border border-gray-800;
+    @apply bg-[#1e1e1e] text-gray-100 p-6 rounded-lg overflow-x-auto mb-8 border border-gray-800 shadow-lg;
   }
 
   .prose pre code {
-    @apply bg-transparent p-0 text-gray-100 text-sm;
+    @apply bg-transparent p-0 text-gray-100 text-sm border-0;
   }
 
   .prose blockquote {
-    @apply border-l-4 border-gray-300 pl-6 italic my-8 text-gray-700 text-lg leading-8;
-    @apply bg-gray-50 py-4 rounded-r-lg;
+    @apply border-l-4 border-gray-300 pl-6 my-8 text-gray-700 text-lg leading-8;
+    @apply bg-gray-50 py-4 pr-4 rounded-r-lg;
   }
 
   .prose blockquote p {
@@ -80,7 +86,7 @@
   }
 
   .prose img {
-    @apply rounded-xl my-8 shadow-sm;
+    @apply rounded-lg my-8 shadow-md;
   }
 
   .prose strong {
@@ -96,11 +102,21 @@
   }
 
   .prose th {
-    @apply border border-gray-300 px-4 py-2 bg-gray-50 font-semibold text-left;
+    @apply border border-gray-200 px-4 py-3 bg-gray-50 font-semibold text-left text-gray-900;
   }
 
   .prose td {
-    @apply border border-gray-300 px-4 py-2;
+    @apply border border-gray-200 px-4 py-3 text-gray-700;
+  }
+  
+  /* Notion-style card hover effect */
+  .notion-card {
+    @apply relative overflow-hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .notion-card:hover {
+    transform: translateY(-2px);
   }
 }
 
