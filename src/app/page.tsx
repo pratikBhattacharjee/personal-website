@@ -88,7 +88,7 @@ export default function Home() {
           {/* Introduction */}
           <div className="space-y-4">
             <p className="text-lg leading-relaxed text-gray-700">
-              Hi, I'm{' '}
+              Hi, I&apos;m{' '}
               <span className="font-semibold text-gray-900">
                 Pratik Bhattacharjee
               </span>{' '}
@@ -108,10 +108,10 @@ export default function Home() {
               <span className="font-medium text-gray-900">
                 The University of Hong Kong
               </span>
-              , and since then I've been working across different areas of
-              technology, not because I'm trying to prove anything, but because
-              I genuinely enjoy learning and creating. Earlier in my journey, I
-              co-founded{' '}
+              , and since then I&apos;ve been working across different areas of
+              technology, not because I&apos;m trying to prove anything, but
+              because I genuinely enjoy learning and creating. Earlier in my
+              journey, I co-founded{' '}
               <span className="font-medium text-gray-900">
                 GridFlow HK Limited
               </span>
@@ -124,7 +124,7 @@ export default function Home() {
           {/* Current Projects */}
           <div className="space-y-4">
             <p className="leading-relaxed text-gray-700">
-              These days, I'm building two projects close to my heart:
+              These days, I&apos;m building two projects close to my heart:
             </p>
 
             <div className="grid gap-4 md:grid-cols-2">
@@ -155,20 +155,20 @@ export default function Home() {
           {/* Personal Life */}
           <div className="space-y-4">
             <p className="leading-relaxed text-gray-700">
-              Outside of work, I'm just a normal guy trying to enjoy the little
-              things. I love football, I play Battlefield 6 when I want to turn
-              my brain off for a while, and I really value spending time with my
-              friends — those are the moments that remind me to breathe and just
-              be present.
+              Outside of work, I&apos;m just a normal guy trying to enjoy the
+              little things. I love football, I play Battlefield 6 when I want
+              to turn my brain off for a while, and I really value spending time
+              with my friends — those are the moments that remind me to breathe
+              and just be present.
             </p>
           </div>
 
           {/* Closing */}
           <div className="pt-4">
             <p className="leading-relaxed text-gray-700">
-              At the end of the day, I'm someone who likes to build, stay
+              At the end of the day, I&apos;m someone who likes to build, stay
               curious, and grow a little every year. If any of this resonates or
-              you'd like to connect, I'm always open to conversations.
+              you&apos;d like to connect, I&apos;m always open to conversations.
             </p>
           </div>
         </div>
@@ -201,19 +201,14 @@ export default function Home() {
             </p>
           </div>
 
-          {/* GraphIt Card */}
-          <div className="notion-card group relative cursor-pointer overflow-hidden rounded-xl border border-gray-200 bg-white p-7 transition-all duration-200 hover:border-gray-400 hover:shadow-lg">
-            <div className="absolute right-3 top-3">
-              <span className="inline-block rounded-full border border-gray-200 bg-gray-100 px-2.5 py-1 text-xs font-medium text-gray-700">
-                Coming Soon
-              </span>
-            </div>
+          {/* GridFlow Card */}
+          <div className="notion-card group cursor-pointer rounded-xl border border-gray-200 bg-white p-7 transition-all duration-200 hover:border-gray-400 hover:shadow-lg">
             <h3 className="mb-3 text-xl font-semibold text-gray-900 transition-colors group-hover:text-gray-600">
-              GraphIt
+              GridFlow
             </h3>
             <p className="leading-relaxed text-gray-600">
-              AI chart generator that transforms data into beautiful, insightful
-              visualizations.
+              EV and energy-optimization technology for sustainable power
+              management.
             </p>
           </div>
         </div>
